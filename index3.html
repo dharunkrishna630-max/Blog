@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Tales 🌍 | Dharun’s Travel Blog</title>
+
+  <style>
+    /* ---------- General Styles ---------- */
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #fefefe;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #ff9966, #ff5e62);
+      color: white;
+      padding: 2rem 1rem;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      margin-top: 1rem;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 12px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: opacity 0.3s;
+    }
+
+    nav a:hover {
+      opacity: 0.8;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    /* ---------- Blog Section ---------- */
+    .blog-post {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      margin-bottom: 2rem;
+      transition: transform 0.3s ease;
+    }
+
+    .blog-post:hover {
+      transform: scale(1.02);
+    }
+
+    .blog-post img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+    }
+
+    .blog-post h2 {
+      color: #ff5e62;
+    }
+
+    /* ---------- Gallery Section ---------- */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      margin: 2rem 0;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      border-radius: 10px;
+      transition: transform 0.3s ease, filter 0.3s;
+      cursor: pointer;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      filter: brightness(1.1);
+    }
+
+    /* ---------- Contact Form ---------- */
+    form {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    form h2 {
+      text-align: center;
+      color: #ff5e62;
+    }
+
+    label {
+      display: block;
+      margin-top: 1rem;
+      font-weight: 500;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+      font-family: inherit;
+      transition: border-color 0.3s;
+    }
+
+    input:focus, textarea:focus {
+      border-color: #ff5e62;
+      outline: none;
+    }
+
+    button {
+      display: block;
+      width: 100%;
+      background-color: #ff5e62;
+      color: white;
+      border: none;
+      padding: 12px;
+      font-size: 1rem;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 15px;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #ff9966;
+    }
+
+    /* ---------- Footer ---------- */
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #ff5e62;
+      color: white;
+      margin-top: 3rem;
+    }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Travel Tales 🌍</h1>
+    <nav>
+      <a href="#blog">Blog Posts</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Blog Posts -->
+    <section id="blog">
+      <article class="blog-post">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Beach view">
+        <h2>🏖️ Escape to the Maldives</h2>
+        <p>
+          The turquoise waters, white sands, and endless sunshine of the Maldives make it a dream destination. 
+          I spent my mornings snorkeling with vibrant marine life and my evenings watching breathtaking sunsets from the beach huts.
+        </p>
+      </article>
+
+      <article class="blog-post">
+        <img src="https://images.unsplash.com/photo-1536063211352-0b94219f6214" alt="Mountain view">
+        <h2>🏔️ Trekking Through the Himalayas</h2>
+        <p>
+          A once-in-a-lifetime experience! The crisp mountain air and scenic trails made every step worth it. 
+          Local tea houses offered warmth, comfort, and the most delicious butter tea you’ll ever taste.
+        </p>
+      </article>
+
+      <article class="blog-post">
+        <img src="https://images.unsplash.com/photo-1549887534-1c3a6e7e9f59" alt="City view">
+        <h2>🌆 Exploring Tokyo Nights</h2>
+        <p>
+          Tokyo is a perfect blend of tradition and technology. From ancient temples to futuristic city lights, 
+          every corner has something exciting to discover. Don’t miss out on authentic ramen from a local street vendor!
+        </p>
+      </article>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section id="gallery">
+      <h2 style="text-align:center; color:#ff5e62;">📸 Photo Gallery</h2>
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1" alt="Paris">
+        <img src="https://images.unsplash.com/photo-1505765050516-f72dcac9c60e" alt="New York">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Bali">
+        <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401" alt="Santorini">
+        <img src="https://images.unsplash.com/photo-1470770903676-69b98201ea1c" alt="London">
+        <img src="https://images.unsplash.com/photo-1511739001486-6bfe10ce785f" alt="Rome">
+      </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact">
+      <form onsubmit="submitForm(event)">
+        <h2>📬 Contact Me</h2>
+        <label for="name">Your Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="Share your thoughts..." required></textarea>
+
+        <button type="submit">Send Message ✈️</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Travel Tales | Made with ❤️ by Dharun Krishna
+  </footer>
+
+  <script>
+    // Smooth scroll for nav links
+    document.querySelectorAll("nav a").forEach(link => {
+      link.addEventListener("click", function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute("href")).scrollIntoView({
+          behavior: "smooth"
+        });
+      });
+    });
+
+    // Contact form interactivity
+    function submitForm(event) {
+      event.preventDefault();
+      const name = document.getElementById("name").value;
+      const email = document.getElementById("email").value;
+      const message = document.getElementById("message").value;
+
+      if (name && email && message) {
+        alert(`Thank you, ${name}! ✨ Your message has been sent successfully.`);
+        document.querySelector("form").reset();
+      }
+    }
+  </script>
+
+</body>
+</html>
